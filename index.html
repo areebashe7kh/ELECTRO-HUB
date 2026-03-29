@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Electro-Hub</title>
+</head>
+<body>
+    
+    <nav>
+        <div class="logo"><i class="fa-solid fa-bolt"></i> ElectroHub</div>
+        
+        <div class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Testimonials</a></li>
+            <li class="mobile-only-item">
+                <button class="btn mobile-btn">Shop Now</button>
+            </li>
+        </ul>
+
+        <button class="btn desktop-btn">Shop Now</button>
+    </nav>
+
+    <header class="tech-section">
+        <div class="hero-content">
+            <h1>Discover the Future of Tech</h1>
+            <p>Explore our curated selection of the latest and greatest electronic gadgets, from smartphones to smart home devices.</p>
+            <button class="explore-btn">Explore Products</button>
+        </div>
+    </header>
+
+    <div class="feature-prod">
+        <h2>Featured Products</h2>
+    </div>
+
+    <main class="card-section">
+        <section class="card">
+            <div class="img-container">
+                <img src="phone.jpg" alt="Smartphone">
+            </div>
+            <h1>Smartphone X</h1>
+            <p>Latest generation smartphone with AI camera and stunning display.</p>
+            <h2 class="price">$999</h2>
+            <button class="price-btn">Buy Now</button>
+        </section>
+
+        <section class="card">
+            <div class="img-container">
+                <img src="laptop.jpg" alt="Laptop">
+            </div>
+            <h1>Laptop Pro</h1>
+            <p>Powerful and lightweight laptop for professionals on the go.</p>
+            <h2 class="price">$1499</h2>
+            <button class="price-btn">Buy Now</button>
+        </section>
+
+        <section class="card">
+            <div class="img-container">
+                <img src="smartwatch.jpg" alt="Smartwatch">
+            </div>
+            <h1>Smartwatch S</h1>
+            <p>Track your fitness and stay connected with this sleek smartwatch.</p>
+            <h2 class="price">$299</h2>
+            <button class="price-btn">Buy Now</button>
+        </section>
+
+        <section class="card">
+            <div class="img-container">
+                <img src="earpods.jpg" alt="EarPods">
+            </div>
+            <h1>Airpods Pro</h1>
+            <p>Immersive sound quality with noise-cancelling technology.</p>
+            <h2 class="price">$199</h2>
+            <button class="price-btn">Buy Now</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Areeba Sheikh. All Rights Reserved. 👌</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+
+        hamburger.addEventListener('click', () => {
+            // Toggle the active class to show/hide menu
+            navLinks.classList.toggle('nav-active');
+            
+            // Change Icon from Bars to X
+            const icon = hamburger.querySelector('i');
+            if (navLinks.classList.contains('nav-active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            } else {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            }
+        });
+    </script>
+</body>
+</html>
